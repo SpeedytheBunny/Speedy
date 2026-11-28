@@ -1,221 +1,288 @@
+/* =========================================================
+   Speedy the Bunny — shared skin for the game pages
+   Matches site.css (palette, type, nav, footer, buttons).
+   Loaded last by each game via @import, so it overrides the
+   game's own page styling. Canvas art is untouched.
+   ========================================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Lilita+One&display=swap");
+
 :root {
-  --ink: #14224a;
-  --sky: #78c6ff;
-  --sky2: #cdeeff;
-  --blue: #2f6fe0;
-  --sun: #f7b500;
-  --pink: #ff6fa6;
+  /* Brand palette (same values as site.css) */
+  --ink: #0b1f44;
+  --speedy-blue: #004faf;
+  --speedy-blue-deep: #00347a;
+  --sneaker-red: #e0352b;
+  --paper: #fffdf8;
+
+  /* Names the games already use, remapped to the brand palette */
+  --sky: #7fb6ff;
+  --sky2: #d9e9ff;
+  --blue: var(--speedy-blue);
+  --sun: #ffc233;
+  --pink: #f78fb3;
   --green: #2fbf62;
-  --red: #f03a3a;
-  --cream: #fffaf0;
-  --disp: 'Lilita One', 'Chalkboard SE', 'Comic Sans MS', system-ui, sans-serif;
-  --body: 'Fredoka', 'Trebuchet MS', system-ui, sans-serif;
+  --red: var(--sneaker-red);
+  --cream: var(--paper);
+
+  --disp: "Lilita One", "Arial Rounded MT Bold", system-ui, sans-serif;
+  --body: "Fredoka", "Trebuchet MS", system-ui, sans-serif;
+
+  --game-nav-h: 64px;
+  --game-foot-h: 56px;
 }
 
+/* ---------- Page background ---------- */
 body {
   color: var(--ink);
   font-family: var(--body);
   background:
-    radial-gradient(ellipse at 14% 12%, rgba(255, 255, 255, .92) 0 6%, transparent 24%),
-    radial-gradient(ellipse at 87% 14%, rgba(255, 210, 63, .26) 0 5%, transparent 22%),
-    linear-gradient(180deg, var(--sky), var(--sky2) 70%, #eaf8ff);
+    repeating-linear-gradient(-12deg, transparent 0 46px, rgba(255, 255, 255, 0.05) 46px 50px),
+    radial-gradient(circle at 85% 12%, rgba(255, 194, 51, 0.35), transparent 38%),
+    radial-gradient(circle at 10% 95%, rgba(255, 255, 255, 0.18), transparent 40%),
+    linear-gradient(135deg, #0a63d1 0%, var(--speedy-blue) 45%, var(--speedy-blue-deep) 100%);
   background-attachment: fixed;
 }
 
+/* ---------- Buttons ---------- */
 body .big {
   border: 3px solid var(--ink);
-  border-radius: 12px;
+  border-radius: 999px;
   background: var(--sun);
   color: var(--ink);
   font-family: var(--disp);
   font-weight: 400;
+  letter-spacing: 0.01em;
   text-shadow: none;
-  box-shadow: 0 5px 0 var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
   transform: none;
-  transition: transform .14s ease, box-shadow .14s ease, filter .14s ease;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
 }
 
 body .big.alt {
-  background: var(--blue);
+  background: var(--sneaker-red);
   color: #fff;
 }
 
 body .big.ghost {
-  background: var(--cream);
+  background: #fff;
   color: var(--ink);
 }
 
 @media (hover: hover) {
   body .big:hover:not(:disabled) {
-    transform: translateY(-2px);
-    box-shadow: 0 7px 0 var(--ink);
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 var(--ink);
   }
 }
 
 body .big:active:not(:disabled) {
-  transform: translateY(3px);
-  box-shadow: 0 2px 0 var(--ink);
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ink);
 }
 
+/* ---------- Cards (character / stage pickers) ---------- */
 body .card,
 body .card:nth-child(even),
 body .stcard,
 body .stcard:nth-child(even) {
-  border-color: var(--ink);
-  border-radius: 8px;
-  box-shadow: 0 5px 0 var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 5px 5px 0 var(--ink);
   transform: none;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
 
 body .card:hover,
 body .card:focus-visible,
 body .stcard:hover {
-  transform: translateY(-3px);
+  transform: translate(-3px, -4px);
+  box-shadow: 8px 9px 0 var(--ink);
 }
 
+/* Segmented options (Racing World menu) */
 body .seg {
   border-color: var(--ink);
-  border-radius: 8px;
+  border-radius: 999px;
   font-family: var(--body);
+  font-weight: 600;
 }
 
+/* ---------- Controls help box ---------- */
 body .help {
-  border: 2px solid var(--ink);
-  border-radius: 10px;
-  background: rgba(20, 34, 74, .84);
+  border: 3px solid var(--ink);
+  border-radius: 16px;
+  background: rgba(11, 31, 68, 0.9);
   color: #fff;
-  box-shadow: 0 4px 0 var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+/* Key caps were inheriting white text on a white key */
+body kbd {
+  color: var(--ink);
+  background: #fff;
+  font-family: var(--body);
+  font-weight: 600;
 }
 
 body .big:focus-visible,
 body .card:focus-visible,
-body .seg:focus-visible {
-  outline: 3px solid #fff;
+body .seg:focus-visible,
+.game-nav a:focus-visible,
+.game-footer a:focus-visible {
+  outline: 3px solid var(--sun);
   outline-offset: 3px;
 }
 
+/* Rotate-your-phone screens */
 body #rotlock,
 body #rotfull {
-  background: linear-gradient(180deg, var(--sky), #eaf8ff);
-  color: var(--ink);
+  background: linear-gradient(135deg, #0a63d1, var(--speedy-blue-deep));
+  color: #fff;
+  font-family: var(--disp);
 }
 
-.game-nav {
+/* ---------- Navigation (matches the website) ----------
+   :is(#topbar, .game-nav) carries ID specificity so these
+   rules beat the Fighters page's own #topbar styles. */
+body :is(#topbar, .game-nav) {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   z-index: 20;
-  background: #034d8e;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+  display: block;
+  height: var(--game-nav-h);
+  padding: 0;
+  background: rgba(255, 253, 248, 0.92);
+  backdrop-filter: saturate(1.4) blur(12px);
+  -webkit-backdrop-filter: saturate(1.4) blur(12px);
+  border-bottom: 3px solid var(--ink);
+  box-shadow: none;
 }
 
-.game-nav .top-nav-inner {
-  max-width: 1200px;
+body :is(#topbar, .game-nav) .top-nav-inner {
+  max-width: 1180px;
+  height: 100%;
   margin: 0 auto;
-  padding: .5rem 1rem;
+  padding: 0 clamp(16px, 4vw, 32px);
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 1rem;
 }
 
-.game-nav .top-nav-logo img {
+body :is(#topbar, .game-nav) .top-nav-logo img {
   display: block;
   width: auto;
-  height: 50px;
+  height: 46px;
+  filter: none;
 }
 
-.game-nav .top-nav-links {
+body :is(#topbar, .game-nav) .top-nav-links {
   display: flex;
-  gap: 1.5rem;
+  align-items: center;
+  gap: clamp(0.25rem, 1.5vw, 0.75rem);
 }
 
-.game-nav .top-nav-links a {
-  color: #fff;
+body :is(#topbar, .game-nav) .top-nav-links a {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--ink);
   font-family: var(--body);
-  font-size: 20px;
-  font-weight: 700;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.2;
   text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-.game-nav .top-nav-links a:hover {
+body :is(#topbar, .game-nav) .top-nav-links a:hover {
+  background: var(--speedy-blue);
   color: #fff;
 }
 
-body #topbar {
-  display: block;
-  height: auto;
-  padding: 0;
-  z-index: 20;
-  background: #034d8e;
-  backdrop-filter: blur(6px);
+body :is(#topbar, .game-nav) .top-nav-links a.nav-cta {
+  background: var(--sneaker-red);
+  color: #fff;
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
 }
 
-body #topbar .top-nav-logo img {
-  height: 50px;
+body :is(#topbar, .game-nav) .top-nav-links a.nav-cta:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--ink);
 }
 
-body #topbar nav {
-  gap: 1.5rem;
-}
-
-body #topbar nav a {
-  padding: 0;
-  font-family: var(--body);
-  font-size: 20px;
-}
-
-.game-footer,
-body #sitefoot {
+/* ---------- Footer (slim bar, leaves more room to play) ---------- */
+body :is(#sitefoot, .game-footer) {
   position: fixed;
   right: 0;
   bottom: 0;
   left: 0;
   z-index: 20;
+  width: auto;
+  min-height: var(--game-foot-h);
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
-  gap: 8px;
-  padding: 12px 16px max(12px, env(safe-area-inset-bottom));
-  background: #1663a7;
-  color: #fff;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding: 8px clamp(16px, 4vw, 32px) max(8px, env(safe-area-inset-bottom));
+  background: var(--ink);
+  border-top: 3px solid var(--ink);
+  color: rgba(255, 255, 255, 0.9);
   font-family: var(--body);
-  text-align: center;
+  text-align: left;
 }
 
-.game-footer p,
-body #sitefoot .fl {
+/* copyright on the left */
+body :is(#sitefoot, .game-footer) :is(.cp, small) {
+  order: 0;
+  margin-right: auto;
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+/* "Follow Speedy's adventures" + Instagram on the right */
+body :is(#sitefoot, .game-footer) :is(.fl, p) {
+  order: 1;
   margin: 0;
-  font-size: 16px;
-  font-weight: 700;
+  font-size: 0.95rem;
+  font-weight: 600;
 }
 
-.game-footer a,
-body #sitefoot a.ig {
+body :is(#sitefoot, .game-footer) :is(a.ig, a.game-instagram) {
+  order: 2;
   display: inline-flex;
-  color: #fff;
   line-height: 0;
+  border-radius: 10px;
+  transition: transform 0.15s ease;
 }
 
-.game-footer img,
-body #sitefoot a.ig svg {
+body :is(#sitefoot, .game-footer) :is(a.ig, a.game-instagram):hover {
+  transform: translateY(-2px) rotate(-4deg);
+}
+
+body :is(#sitefoot, .game-footer) img,
+body :is(#sitefoot, .game-footer) a.ig svg {
   display: block;
-  width: 30px;
-  height: 30px;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: linear-gradient(45deg, #f9a825, #e0352b 45%, #c13584 75%, #5b51d8);
 }
 
-.game-footer small,
-body #sitefoot .cp {
-  font-size: 13px;
-  opacity: .9;
-}
-
+/* ---------- Layout around the game ---------- */
 body:has(.game-nav):not(:has(#game.on)):not(:has(#wrap.playing)) {
-  padding: 64px 0 113px !important;
+  padding: var(--game-nav-h) 0 var(--game-foot-h) !important;
 }
 
 body:has(.game-nav):not(:has(#game.on)):not(:has(#wrap.playing)) #wrap {
-  width: min(100%, calc((100dvh - 193px) * 16 / 9));
+  width: min(100%, calc((100dvh - var(--game-nav-h) - var(--game-foot-h) - 24px) * 16 / 9));
 }
 
 body:has(#game.on),
@@ -223,53 +290,54 @@ body:has(#wrap.playing) {
   padding: 0 !important;
 }
 
-body:has(#game.on) .game-nav,
-body:has(#game.on) .game-footer,
-body:has(#wrap.playing) .game-nav,
-body:has(#wrap.playing) .game-footer {
+body:has(#game.on) :is(#topbar, .game-nav, #sitefoot, .game-footer),
+body:has(#wrap.playing) :is(#topbar, .game-nav, #sitefoot, .game-footer) {
   display: none;
 }
 
+/* ---------- Small screens ---------- */
 @media (max-width: 600px) {
-  .game-nav .top-nav-inner {
-    padding: .4rem 1rem;
+  :root { --game-nav-h: 58px; --game-foot-h: 52px; }
+
+  body :is(#topbar, .game-nav) .top-nav-logo img { height: 36px; }
+
+  body :is(#topbar, .game-nav) .top-nav-links a {
+    padding: 0.4rem 0.65rem;
+    font-size: 0.95rem;
   }
 
-  .game-nav .top-nav-logo img,
-  body #topbar .top-nav-logo img {
-    height: 36px;
+  body :is(#topbar, .game-nav) .top-nav-links a.nav-hide-sm { display: none; }
+
+  body :is(#sitefoot, .game-footer) :is(.fl, p) { display: none; }
+  body :is(#sitefoot, .game-footer) :is(.cp, small) { font-size: 0.8rem; }
+}
+
+/* Phones held sideways: keep the game as big as possible */
+@media (max-height: 520px) {
+  :root { --game-nav-h: 44px; --game-foot-h: 0px; }
+
+  body :is(#topbar, .game-nav) { border-bottom-width: 2px; }
+  body :is(#topbar, .game-nav) .top-nav-logo img { height: 30px; }
+
+  body :is(#topbar, .game-nav) .top-nav-links a {
+    padding: 0.25rem 0.7rem;
+    font-size: 0.9rem;
   }
 
-  .game-nav .top-nav-links {
-    gap: 1rem;
-  }
+  body :is(#topbar, .game-nav) .top-nav-links a.nav-cta { box-shadow: 2px 2px 0 var(--ink); }
 
-  .game-nav .top-nav-links a,
-  body #topbar nav a {
-    font-size: 16px;
+  body :is(#sitefoot, .game-footer) { display: none; }
+
+  body:has(.game-nav):not(:has(#game.on)):not(:has(#wrap.playing)) #wrap {
+    width: min(100%, calc((100dvh - var(--game-nav-h) - 8px) * 16 / 9));
   }
 }
 
-@media (max-height: 520px) {
-  .game-nav .top-nav-inner {
-    padding: .25rem 1rem;
-  }
-
-  .game-nav .top-nav-logo img,
-  body #topbar .top-nav-logo img {
-    height: 30px;
-  }
-
-  body:has(.game-nav):not(:has(#game.on)):not(:has(#wrap.playing)) {
-    padding: 42px 0 0 !important;
-  }
-
-  body:has(.game-nav):not(:has(#game.on)):not(:has(#wrap.playing)) #wrap {
-    width: min(100%, calc((100dvh - 50px) * 16 / 9));
-  }
-
-  .game-footer,
-  body #sitefoot {
-    display: none;
+@media (prefers-reduced-motion: reduce) {
+  body .big,
+  body .card,
+  body .stcard,
+  body :is(#topbar, .game-nav) .top-nav-links a {
+    transition: none;
   }
 }
