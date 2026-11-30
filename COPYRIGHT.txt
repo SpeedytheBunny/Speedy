@@ -1,0 +1,12 @@
+Speedy the Bunny: World Grand Prix
+Copyright (c) 2026 Speedy the Bunny. All rights reserved.
+
+This game and everything in this folder belong to Speedy the Bunny, including:
+  - the game code (index.html)
+  - the characters Speedy the Bunny, Sunshine the Bunny, Starlor the Dark
+    Challenger and Robotron the Robot, and their names, logos, artwork and
+    3D designs (assets folder)
+  - the tracks, karts, items, music and sound effects
+
+No part of this game may be copied, modified, shared, published, sold or used
+in any other project without written permission from the owner.
