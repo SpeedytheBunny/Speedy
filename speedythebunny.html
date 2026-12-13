@@ -17,7 +17,7 @@
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Lilita+One&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Rubik:ital,wght@0,500..900;1,500..900&display=swap">
 <link rel="stylesheet" href="site.css">
 <link rel="preload" as="image" href="SpeedyTheBunnyLogo.png">
 <script>document.documentElement.classList.add("js")</script>
@@ -27,56 +27,62 @@
 <body class="theme-speedy">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="nav">
-  <div class="wrap nav-inner">
-    <a class="nav-logo" href="index.html" aria-label="Speedy the Bunny home">
-      <img src="SpeedyTheBunny-Logo.png" alt="Speedy the Bunny" width="117" height="50">
-    </a>
-    <nav aria-label="Main">
-      <ul class="nav-links">
-        <li><a href="index.html" class="nav-hide-sm">Home</a></li>
-        <li><a href="index.html#characters" aria-current="page">Characters</a></li>
-        <li><a href="speedythebunnygames.html" class="nav-cta">Play games</a></li>
-      </ul>
-    </nav>
+  <div class="wrap">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html" aria-label="Speedy the Bunny home">
+        <img src="SpeedyTheBunny-Logo.png" alt="Speedy the Bunny" width="117" height="50">
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="index.html#characters" aria-current="page">Characters</a></li>
+          <li><a href="index.html#games" class="nav-hide-sm">Games</a></li>
+          <li><a href="speedythebunnygames.html" class="nav-cta"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 7h10a5 5 0 0 1 4.9 6l-.8 4a2.7 2.7 0 0 1-4.6 1.3L14 16h-4l-2.5 2.3A2.7 2.7 0 0 1 2.9 17l-.8-4A5 5 0 0 1 7 7zm0 3v1.5H5.5v1.5H7v1.5h1.5V13H10v-1.5H8.5V10H7zm9.5.2a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 2.2a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg> Play free</a></li>
+        </ul>
+      </nav>
+    </div>
   </div>
 </header>
 
 <main id="main">
 
 <section class="char-hero">
-  <div class="speed-lines" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="speed-lines" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="watermark" aria-hidden="true">Speedy</div>
   <div class="wrap hero-inner">
-    <div>
-      <a class="crumb" href="index.html#characters"><span aria-hidden="true">&larr;</span> All characters</a><br>
-      <span class="eyebrow">Super-fast superhero</span>
+    <div class="hero-copy">
+      <a class="crumb" href="index.html#characters"><span aria-hidden="true">&larr;</span> All characters</a>
+      <span class="eyebrow"><span class="dot"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></span> Super-fast superhero</span>
       <h1>Speedy<span class="hl">the Bunny</span></h1>
       <p class="hero-lead">Speedy the Bunny is hopping into action! He&rsquo;s a fun, lovable superhero bunny known for his amazing speed and endless energy. When adventure calls, Speedy races in to help wherever he&rsquo;s needed.</p>
+      <ul class="chips"><li class="chip">Brave</li><li class="chip">Curious</li><li class="chip">Always moving</li><li class="chip">Super speed</li></ul>
     </div>
-    <div class="wordmark">
+    <div class="char-art">
       <img src="SpeedyTheBunnyLogo.png" alt="Speedy the Bunny logo" width="681" height="290" fetchpriority="high">
     </div>
   </div>
-  <div class="runner-track" aria-hidden="true">
-    <div class="runner"><img src="SpeedyTheBunny.png" alt=""></div>
-  </div>
 </section>
 
-<section class="section">
+<div class="ticker-zone" aria-hidden="true">
+  <div class="runner-track"><div class="runner"><img src="SpeedyTheBunny.png" alt="" width="312" height="323"></div></div>
+  <div class="ticker t1"><div class="ticker-inner"><div class="ticker-track"><span>Brave</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Curious</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Always moving</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Super speed</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Speedy</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Brave</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Curious</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Always moving</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Super speed</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Speedy</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg></div><div class="ticker-track"><span>Brave</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Curious</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Always moving</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Super speed</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Speedy</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Brave</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Curious</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Always moving</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Super speed</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Speedy</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg></div></div></div>
+  <div class="ticker t2"><div class="ticker-inner"><div class="ticker-track"><span>Speedy &amp; friends</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Fast feet</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Big heart</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Speedy &amp; friends</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Fast feet</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Big heart</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg></div><div class="ticker-track"><span>Speedy &amp; friends</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Fast feet</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Big heart</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Speedy &amp; friends</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Fast feet</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><span>Big heart</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg></div></div></div>
+</div>
+
+<section class="section tight-top">
   <div class="wrap split">
     <div class="badge-art reveal"><img src="SpeedyTheBunnyLogoWebSite.png" alt="Speedy the Bunny badge" loading="lazy"></div>
-    <div class="reveal">
+    <div class="reveal" style="--d:.1s">
       <span class="kicker">About</span>
       <h2>More than just speed</h2>
-      <p>Speedy the Bunny is a cheerful, adventurous bunny with a special gift: he can run really, really fast. But his greatest strength isn&rsquo;t his speed. It&rsquo;s his heart.</p><p>Loved by kids and grown-ups, Speedy is a superhero who believes in kindness, bravery and never giving up. Whether he&rsquo;s racing across fields, exploring new places or helping a friend, Speedy shows that being a hero means doing your best and having fun along the way.</p><p>Speedy&rsquo;s world is just getting started. New adventures, characters and powers are on the way.</p>
-      <ul class="chips"><li class="chip">Brave</li><li class="chip">Curious</li><li class="chip">Always moving</li><li class="chip">Super speed</li></ul>
+<p>Speedy the Bunny is a cheerful, adventurous bunny with a special gift: he can run really, really fast. But his greatest strength isn&rsquo;t his speed. It&rsquo;s his heart.</p><p>Loved by kids and grown-ups, Speedy is a superhero who believes in kindness, bravery and never giving up. Whether he&rsquo;s racing across fields, exploring new places or helping a friend, Speedy shows that being a hero means doing your best and having fun along the way.</p><p>Speedy&rsquo;s world is just getting started. New adventures, characters and powers are on the way.</p>
     </div>
   </div>
 </section>
 
-<section class="section section-tint">
+<section class="section" style="padding-top:0">
   <div class="wrap">
     <div class="origin reveal">
-      <figure class="polaroid" style="margin:0">
+      <figure class="polaroid">
         <img src="SpeedyTheBunnyOriginal.jpg" alt="Original hand-drawn design of Speedy the Bunny" loading="lazy">
         <figcaption>The original sketch</figcaption>
       </figure>
@@ -89,30 +95,33 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="others" style="padding-top:0">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="kicker">The crew</span>
-      <h2>Meet the others</h2>
+      <div>
+        <span class="kicker">The crew</span>
+        <h2>Meet the others</h2>
+      </div>
     </div>
-    <div class="mini-grid reveal"><a class="mini-card c-sunshine" href="sunshinethebunny.html"><img src="SunshineTheBunnyLogoLink.png" alt="" loading="lazy">Sunshine</a><a class="mini-card c-starlor" href="starlor.html"><img src="StarLorLogoLink.png" alt="" loading="lazy">StarLor</a><a class="mini-card c-robotron" href="robotron.html"><img src="RoboTronLogoLink.png" alt="" loading="lazy">RoboTron</a></div>
+    <div class="mini-grid"><a class="mini-card c-sunshine reveal" style="--d:0.0s" href="sunshinethebunny.html"><img src="SunshineTheBunnyLogoWebsite.png" alt="" loading="lazy"><span class="nm">Sunshine</span><span class="rl">Weather &amp; nature hero</span></a><a class="mini-card c-starlor reveal" style="--d:0.05s" href="starlor.html"><span class="tag">Coming soon</span><img src="StarLorLogoWebsite.png" alt="" loading="lazy"><span class="nm">StarLor</span><span class="rl">The dark challenger</span></a><a class="mini-card c-robotron reveal" style="--d:0.1s" href="robotron.html"><span class="tag">Coming soon</span><img src="RoboTronLogoWebsite.png" alt="" loading="lazy"><span class="nm">RoboTron</span><span class="rl">The robot</span></a></div>
   </div>
 </section>
 
 <section class="wrap">
   <div class="cta-band reveal">
-    <div class="speed-lines" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="speed-lines" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
     <div>
       <h2>Ready to play?</h2>
       <p>Jump into a Speedy the Bunny game, free with 1 or 2 players.</p>
     </div>
-    <a class="btn" href="speedythebunnygames.html">Play games <span class="arrow" aria-hidden="true">&rarr;</span></a>
+    <a class="btn btn-white" href="speedythebunnygames.html">Play games <span class="arrow" aria-hidden="true">&rarr;</span></a>
   </div>
 </section>
 
 </main>
 
 <footer class="footer">
+  <div class="footer-mark" aria-hidden="true">Speedy</div>
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
@@ -125,7 +134,10 @@
       <div>
         <h4>Characters</h4>
         <ul>
-          <li><a href="speedythebunny.html">Speedy the Bunny</a></li><li><a href="sunshinethebunny.html">Sunshine the Bunny</a></li><li><a href="starlor.html">StarLor</a></li><li><a href="robotron.html">RoboTron</a></li>
+          <li><a href="speedythebunny.html">Speedy the Bunny</a></li>
+          <li><a href="sunshinethebunny.html">Sunshine the Bunny</a></li>
+          <li><a href="starlor.html">StarLor</a></li>
+          <li><a href="robotron.html">RoboTron</a></li>
         </ul>
       </div>
       <div>
@@ -139,7 +151,10 @@
         </ul>
       </div>
     </div>
-    <p class="footer-bottom">&copy; 2026 Speedy the Bunny. All rights reserved.</p>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Speedy the Bunny. All rights reserved.</p>
+      <p>Fast feet. Big heart.</p>
+    </div>
   </div>
 </footer>
 </body>
