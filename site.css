@@ -581,8 +581,8 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 1.75rem); }
 .ticker-zone {
   position: relative;
   z-index: 5;
-  margin-top: calc(var(--slant) * -1 - 72px);
-  padding: 100px 0 44px;
+  margin-top: calc(var(--slant) * -1 - 94px);
+  padding: 122px 0 44px;
   overflow: hidden;
   overflow-x: clip;
   overflow-y: visible;
@@ -600,7 +600,7 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 1.75rem); }
 .ticker-inner { display: flex; width: max-content; }
 .ticker.t1 { z-index: 2; transform: rotate(-2deg); }
 .ticker.t2 { z-index: 1; margin-top: -14px; transform: rotate(1.5deg); background: var(--red); color: #fff; }
-.ticker-zone .runner-track { top: 36px; height: 66px; transform: rotate(-2deg); }
+.ticker-zone .runner-track { top: 36px; height: 88px; transform: rotate(-2deg); }
 .ticker-track {
   display: flex;
   flex-shrink: 0;
@@ -1281,7 +1281,7 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 1.75rem); }
 .runner {
   position: absolute;
   bottom: 0;
-  width: 64px;
+  width: 84px;
   animation: dash 12s linear infinite;
 }
 .runner img { width: 100%; animation: hop 0.42s ease-in-out infinite alternate; }
@@ -1448,6 +1448,7 @@ h3 { font-size: clamp(1.35rem, 2.2vw, 1.75rem); }
   .mini-grid { grid-template-columns: 1fr; }
   .mini-grid.four { grid-template-columns: 1fr 1fr; }
   .mini-card img { width: 96px; height: 96px; }
+  .runner { width: 72px; }
   .mini-grid.four .mini-card { padding: 1.4rem 0.75rem 1.2rem; }
   .mini-grid.four .mini-card .nm { font-size: 1.2rem; }
   .mini-grid.four .mini-card .rl { font-size: 0.85rem; }
